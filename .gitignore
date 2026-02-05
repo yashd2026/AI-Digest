@@ -1,0 +1,18 @@
+# Environment variables (contains secrets)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Data files
+data/*.db
+data/*.json
+data/*.md
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp

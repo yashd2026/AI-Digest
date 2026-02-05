@@ -1,0 +1,18 @@
+# HTTP client
+httpx>=0.25.0
+
+# Telegram bot
+python-telegram-bot>=20.0
+
+# Logging
+loguru>=0.7.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Data validation
+pydantic>=2.0.0
+
+# Vector similarity (for clustering)
+faiss-cpu>=1.7.0
+numpy>=1.24.0
